@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoVera – Premium Auto Detailing</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="header__inner">
+            <a href="#" class="logo">
+                <svg class="logo__icon" viewBox="0 0 40 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M2 18C2 17.4477 2.44772 17 3 17H37C37.5523 17 38 17.4477 38 18V22C38 22.5523 37.5523 23 37 23H3C2.44772 23 2 22.5523 2 22V18Z" fill="#F97316"/>
+                    <path d="M8 17V12C8 9.79086 9.79086 8 12 8H28C30.2091 8 32 9.79086 32 12V17" stroke="#F97316" stroke-width="2"/>
+                    <circle cx="10" cy="23" r="3" fill="#F97316"/>
+                    <circle cx="30" cy="23" r="3" fill="#F97316"/>
+                </svg>
+                AutoVera
+            </a>
+            <nav class="header__nav" id="mainNav">
+                <a href="#hero">Start</a>
+                <a href="#uslugi">Usługi</a>
+                <a href="#dlaczego">Dlaczego my</a>
+                <a href="#realizacje">Realizacje</a>
+                <a href="#blog">Blog</a>
+                <a href="#kontakt">Kontakt</a>
+            </nav>
+            <div class="header__actions">
+                <a href="#kontakt" class="btn btn--orange btn--sm">Umów wizytę</a>
+                <button class="hamburger" id="hamburger" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="hero">
+        <div class="hero__bg img-placeholder img-placeholder--hero">
+            <img src="assets/images/hero-bg.jpg" alt="Auto detailing premium">
+        </div>
+        <div class="hero__overlay"></div>
+        <div class="hero__content">
+            <div class="eyebrow">Auto Detailing Premium</div>
+            <h1>Twoje auto zasługuje na perfekcyjną pielęgnację</h1>
+            <p class="hero__desc">Profesjonalny detailing, korekta lakieru, powłoki ceramiczne i kompleksowa kosmetyka samochodowa dla osób, które chcą zadbać o każdy detal.</p>
+            <div class="hero__btns">
+                <a href="#kontakt" class="btn btn--orange">Umów wizytę</a>
+                <a href="#uslugi" class="btn btn--ghost">Zobacz usługi</a>
+            </div>
+        </div>
+        <div class="hero__indicator">
+            <div class="hero__dot active"></div>
+            <div class="hero__dot"></div>
+            <div class="hero__dot"></div>
+        </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="stats">
+        <div class="stats__inner">
+            <div class="stat-item fade-up">
+                <div class="stat-item__num">1000+</div>
+                <div class="stat-item__label">zadowolonych klientów</div>
+                <div class="stat-item__desc">Każde auto traktujemy indywidualnie, z pełną dbałością o detal.</div>
+            </div>
+            <div class="stat-item__sep"></div>
+            <div class="stat-item fade-up">
+                <div class="stat-item__num">7+</div>
+                <div class="stat-item__label">lat doświadczenia</div>
+                <div class="stat-item__desc">Zdobyte w pracy z autami różnych klas i marek – od codziennych po ekskluzywne.</div>
+            </div>
+            <div class="stat-item__sep"></div>
+            <div class="stat-item fade-up">
+                <div class="stat-item__num">24/7</div>
+                <div class="stat-item__label">szybki kontakt online</div>
+                <div class="stat-item__desc">Odpowiadamy na wiadomości szybko – umów wizytę o każdej porze.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="services" id="uslugi">
+        <div class="services__header">
+            <h5 class="eyebrow">Nasza oferta</h5>
+            <h2>Nasze usługi</h2>
+        </div>
+        <div class="accordion">
+            <div class="accordion__item fade-up">
+                <button class="accordion__trigger">
+                    <span class="accordion__num">01</span>
+                    <span class="accordion__title">Mycie detailingowe</span>
+                    <span class="accordion__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 5v14M5 12h14"/>
+                        </svg>
+                    </span>
+                </button>
+                <div class="accordion__body">
+                    <div class="accordion__inner">
+                        <div class="img-placeholder img-placeholder--service">
+                            <img src="assets/images/service-mycie.jpg" alt="Mycie detailingowe">
+                        </div>
+                        <div class="accordion__text">
+                            <p>Dokładne mycie zewnętrzne i wewnętrzne z użyciem profesjonalnej chemii samochodowej. Usuwamy brud, kamień, owady i inne zanieczyszczenia, dbając o każdy milimetr karoserii.</p>
+                            <a href="#kontakt" class="btn btn--orange btn--sm">Sprawdź usługę</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion__item fade-up">
+                <button class="accordion__trigger">
+                    <span class="accordion__num">02</span>
+                    <span class="accordion__title">Korekta lakieru</span>
+                    <span class="accordion__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 5v14M5 12h14"/>
+                        </svg>
+                    </span>
+                </button>
+                <div class="accordion__body">
+                    <div class="accordion__inner">
+                        <div class="img-placeholder img-placeholder--service">
+                            <img src="assets/images/service-korekta.jpg" alt="Korekta lakieru">
+                        </div>
+                        <div class="accordion__text">
+                            <p>Eliminujemy zarysowania, wiry i matowienie lakieru przy pomocy profesjonalnych polerów i past ściernych. Efekt? Lakier jak z salonu.</p>
+                            <a href="#kontakt" class="btn btn--orange btn--sm">Sprawdź usługę</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion__item fade-up">
+                <button class="accordion__trigger">
+                    <span class="accordion__num">03</span>
+                    <span class="accordion__title">Powłoki ceramiczne</span>
+                    <span class="accordion__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 5v14M5 12h14"/>
+                        </svg>
+                    </span>
+                </button>
+                <div class="accordion__body">
+                    <div class="accordion__inner">
+                        <div class="img-placeholder img-placeholder--service">
+                            <img src="assets/images/service-ceramic.jpg" alt="Powłoki ceramiczne">
+                        </div>
+                        <div class="accordion__text">
+                            <p>Długotrwała ochrona lakieru przed zarysowaniami, promieniami UV i chemią drogową. Powłoki ceramiczne zapewniają głęboki połysk i łatwość utrzymania czystości przez lata.</p>
+                            <a href="#kontakt" class="btn btn--orange btn--sm">Sprawdź usługę</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion__item fade-up">
+                <button class="accordion__trigger">
+                    <span class="accordion__num">04</span>
+                    <span class="accordion__title">Czyszczenie wnętrza</span>
+                    <span class="accordion__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 5v14M5 12h14"/>
+                        </svg>
+                    </span>
+                </button>
+                <div class="accordion__body">
+                    <div class="accordion__inner">
+                        <div class="img-placeholder img-placeholder--service">
+                            <img src="assets/images/service-wnetrze.jpg" alt="Czyszczenie wnętrza">
+                        </div>
+                        <div class="accordion__text">
+                            <p>Kompleksowe oczyszczanie kabiny – deski rozdzielczej, drzwi, dywaników, bagażnika. Stosujemy środki antystatyczne i odświeżające, które zostawiają wnętrze idealnie czyste.</p>
+                            <a href="#kontakt" class="btn btn--orange btn--sm">Sprawdź usługę</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion__item fade-up">
+                <button class="accordion__trigger">
+                    <span class="accordion__num">05</span>
+                    <span class="accordion__title">Pranie tapicerki</span>
+                    <span class="accordion__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 5v14M5 12h14"/>
+                        </svg>
+                    </span>
+                </button>
+                <div class="accordion__body">
+                    <div class="accordion__inner">
+                        <div class="img-placeholder img-placeholder--service">
+                            <img src="assets/images/service-tapicerka.jpg" alt="Pranie tapicerki">
+                        </div>
+                        <div class="accordion__text">
+                            <p>Ekstrakcyjne pranie foteli, podsufitki i mat podłogowych. Usuwamy zapachy, plamy i bakterie, przywracając tapicerce świeży wygląd i neutralny zapach.</p>
+                            <a href="#kontakt" class="btn btn--orange btn--sm">Sprawdź usługę</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion__item fade-up">
+                <button class="accordion__trigger">
+                    <span class="accordion__num">06</span>
+                    <span class="accordion__title">Polerowanie reflektorów</span>
+                    <span class="accordion__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 5v14M5 12h14"/>
+                        </svg>
+                    </span>
+                </button>
+                <div class="accordion__body">
+                    <div class="accordion__inner">
+                        <div class="img-placeholder img-placeholder--service">
+                            <img src="assets/images/service-reflektory.jpg" alt="Polerowanie reflektorów">
+                        </div>
+                        <div class="accordion__text">
+                            <p>Regeneracja zamatowionych i pożółkłych reflektorów. Po zabiegu światła są wyraźnie jaśniejsze, a auto wygląda jak nowe – bez konieczności wymiany kloszy.</p>
+                            <a href="#kontakt" class="btn btn--orange btn--sm">Sprawdź usługę</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion__item fade-up">
+                <button class="accordion__trigger">
+                    <span class="accordion__num">07</span>
+                    <span class="accordion__title">Zabezpieczenie felg</span>
+                    <span class="accordion__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 5v14M5 12h14"/>
+                        </svg>
+                    </span>
+                </button>
+                <div class="accordion__body">
+                    <div class="accordion__inner">
+                        <div class="img-placeholder img-placeholder--service">
+                            <img src="assets/images/service-felgi.jpg" alt="Zabezpieczenie felg">
+                        </div>
+                        <div class="accordion__text">
+                            <p>Czyszczenie i impregnacja felg powłoką ceramiczną lub woskową. Ochrona przed brudem hamulcowym, solą i rdzą – felgi dłużej wyglądają jak nowe.</p>
+                            <a href="#kontakt" class="btn btn--orange btn--sm">Sprawdź usługę</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion__item fade-up">
+                <button class="accordion__trigger">
+                    <span class="accordion__num">08</span>
+                    <span class="accordion__title">Przygotowanie auta do sprzedaży</span>
+                    <span class="accordion__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 5v14M5 12h14"/>
+                        </svg>
+                    </span>
+                </button>
+                <div class="accordion__body">
+                    <div class="accordion__inner">
+                        <div class="img-placeholder img-placeholder--service">
+                            <img src="assets/images/service-sprzedaz.jpg" alt="Przygotowanie auta do sprzedaży">
+                        </div>
+                        <div class="accordion__text">
+                            <p>Kompleksowe przygotowanie pojazdu do sprzedaży: od czyszczenia i korekty lakieru, po odświeżenie wnętrza. Podnosimy wartość i atrakcyjność Twojego auta w oczach kupujących.</p>
+                            <a href="#kontakt" class="btn btn--orange btn--sm">Sprawdź usługę</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Us -->
+    <section class="why" id="dlaczego">
+        <div class="why__inner">
+            <div class="why__left">
+                <h5 class="eyebrow">Nasza przewaga</h5>
+                <h2>Dlaczego warto nas wybrać</h2>
+                <div class="why__cards">
+                    <div class="why-card fade-up">
+                        <div class="why-card__icon">
+                            <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="18" cy="18" r="16" stroke="#F97316" stroke-width="2"/>
+                                <path d="M12 18l4 4 8-8" stroke="#F97316" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4>Doświadczeni detailerzy</h4>
+                            <p>Nasz zespół zna każdy model auta. Pracujemy precyzyjnie i z pasją, bo kochamy samochody tak samo jak Ty.</p>
+                        </div>
+                    </div>
+                    <div class="why-card fade-up">
+                        <div class="why-card__icon">
+                            <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="18" cy="18" r="16" stroke="#F97316" stroke-width="2"/>
+                                <path d="M12 18l4 4 8-8" stroke="#F97316" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4>Bezpieczna chemia premium</h4>
+                            <p>Używamy wyłącznie certyfikowanych środków renomowanych marek. Bezpieczne dla lakieru, skóry i środowiska.</p>
+                        </div>
+                    </div>
+                    <div class="why-card fade-up">
+                        <div class="why-card__icon">
+                            <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="18" cy="18" r="16" stroke="#F97316" stroke-width="2"/>
+                                <path d="M12 18l4 4 8-8" stroke="#F97316" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4>Indywidualne podejście</h4>
+                            <p>Każde auto jest inne. Dobieramy usługi pod stan pojazdu i oczekiwania właściciela – bez gotowych pakietów, do których wciskamy klientów.</p>
+                        </div>
+                    </div>
+                    <div class="why-card fade-up">
+                        <div class="why-card__icon">
+                            <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="18" cy="18" r="16" stroke="#F97316" stroke-width="2"/>
+                                <path d="M12 18l4 4 8-8" stroke="#F97316" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4>Efekt widoczny od razu</h4>
+                            <p>Oddajemy Ci auto gotowe. Bez czekania, bez niedoróbek. Efekty naszej pracy mówią same za siebie.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="why__right img-placeholder img-placeholder--why">
+                <img src="assets/images/why-us.jpg" alt="Dlaczego my">
+            </div>
+        </div>
+    </section>
+
+    <!-- Process -->
+    <section class="process" id="realizacje">
+        <div class="process__inner">
+            <div class="process__header">
+                <h5 class="eyebrow">Jak działamy</h5>
+                <h2>Jak wygląda współpraca?</h2>
+                <p class="process__sub">Od pierwszego kontaktu do odbioru – prowadzimy Cię przez cały proces krok po kroku.</p>
+            </div>
+            <div class="process__steps">
+                <div class="process-step fade-up">
+                    <div class="process-step__num">01</div>
+                    <div class="process-step__line"></div>
+                    <h4>Kontakt i wstępna rozmowa</h4>
+                    <p>Napisz lub zadzwoń. Opowiedz nam o swoim aucie i oczekiwaniach – wstępnie dobierzemy odpowiednie usługi.</p>
+                </div>
+                <div class="process-step fade-up">
+                    <div class="process-step__num">02</div>
+                    <div class="process-step__line"></div>
+                    <h4>Oględziny auta</h4>
+                    <p>Oceniamy stan lakieru, wnętrza i nadwozia na miejscu. Szczera i rzetelna diagnoza bez zbędnych kosztów.</p>
+                </div>
+                <div class="process-step fade-up">
+                    <div class="process-step__num">03</div>
+                    <div class="process-step__line"></div>
+                    <h4>Dobór odpowiednich usług</h4>
+                    <p>Na podstawie oględzin proponujemy konkretne zabiegi dopasowane do stanu pojazdu i Twojego budżetu.</p>
+                </div>
+                <div class="process-step fade-up">
+                    <div class="process-step__num">04</div>
+                    <div class="process-step__line"></div>
+                    <h4>Realizacja i odbiór pojazdu</h4>
+                    <p>Wykonujemy usługi z pełnym zaangażowaniem. Odbierasz auto gotowe, czyste i zabezpieczone.</p>
+                </div>
+            </div>
+            <div class="process__cta">
+                <a href="#kontakt" class="btn btn--orange">Poproś o indywidualną wycenę</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="reviews">
+        <div class="reviews__inner">
+            <div class="reviews__header">
+                <h5 class="eyebrow">Opinie klientów</h5>
+                <h2>Kierowcy nam ufają</h2>
+                <p>Ponad 1000 zadowolonych klientów. Sprawdź, co mówią o nas właściciele aut różnych klas i marek.</p>
+            </div>
+            <div class="reviews__track-wrapper">
+                <div class="reviews__track" id="reviewsTrack">
+                    <div class="review-card">
+                        <div class="review-card__stars">★★★★★</div>
+                        <p>„Korekta lakieru zrobiła niesamowite wrażenie. Zarysowania zniknęły, a lakier wyglądał jak nowy. Polecam każdemu, kto zależy na wyglądzie auta."</p>
+                        <div class="review-card__author">
+                            <div class="avatar">MK</div>
+                            <div>
+                                <strong>Michał Kowalski</strong>
+                                <span>BMW Seria 3</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-card__stars">★★★★★</div>
+                        <p>„Powłoka ceramiczna trzyma się świetnie – minął już rok i auto nadal lśni po każdym deszczu. Obsługa profesjonalna i terminowa."</p>
+                        <div class="review-card__author">
+                            <div class="avatar">AB</div>
+                            <div>
+                                <strong>Anna Ból</strong>
+                                <span>Audi A6</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-card__stars">★★★★★</div>
+                        <p>„Pranie tapicerki skórzanej – efekt niesamowity. Plamy zniknęły, zapach świeży, a fotel jak nowy. Polecam bez zastrzeżeń."</p>
+                        <div class="review-card__author">
+                            <div class="avatar">PW</div>
+                            <div>
+                                <strong>Piotr Wiśniewski</strong>
+                                <span>Mercedes CLA</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-card__stars">★★★★★</div>
+                        <p>„Przygotowanie auta do sprzedaży – kupujący był zachwycony. Dzięki AutoVera sprzedałem samochód szybciej i za wyższą cenę. Niesamowity efekt."</p>
+                        <div class="review-card__author">
+                            <div class="avatar">JN</div>
+                            <div>
+                                <strong>Jakub Nowak</strong>
+                                <span>Volkswagen Golf</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-card__stars">★★★★★</div>
+                        <p>„Mycie detailingowe na najwyższym poziomie. Detal, jakiego nigdzie indziej nie spotkałem. Ekipa wie co robi i to widać na każdym elemencie auta."</p>
+                        <div class="review-card__author">
+                            <div class="avatar">KS</div>
+                            <div>
+                                <strong>Karolina Szymańska</strong>
+                                <span>Porsche Macan</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="reviews__controls">
+                <button class="arrow-btn" id="prevReview" aria-label="Poprzednia opinia">‹</button>
+                <div class="reviews__dots" id="reviewDots"></div>
+                <button class="arrow-btn" id="nextReview" aria-label="Następna opinia">›</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-section__bg img-placeholder img-placeholder--cta">
+            <img src="assets/images/cta-bg.jpg" alt="CTA">
+        </div>
+        <div class="cta-section__overlay"></div>
+        <div class="cta-section__inner">
+            <div class="cta-section__stats">
+                <div class="cta-stat">
+                    <div class="cta-stat__num">1000+</div>
+                    <div class="cta-stat__label">realizacji</div>
+                </div>
+                <div class="cta-stat">
+                    <div class="cta-stat__num">7+</div>
+                    <div class="cta-stat__label">lat doświadczenia</div>
+                </div>
+                <div class="cta-stat">
+                    <div class="cta-stat__num">24/7</div>
+                    <div class="cta-stat__label">kontakt online</div>
+                </div>
+            </div>
+            <div class="cta-section__card">
+                <h2>Pasja do aut. Precyzja w każdym detalu.</h2>
+                <p>Zadbamy o lakier, wnętrze i wygląd Twojego samochodu tak, jakby był naszym własnym autem.</p>
+                <a href="#kontakt" class="btn btn--orange">Umów wizytę</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog -->
+    <section class="blog" id="blog">
+        <div class="blog__inner">
+            <div class="blog__header">
+                <h5 class="eyebrow">Wiedza i inspiracje</h5>
+                <h2>Porady i wiedza o detailingu</h2>
+                <p>Bądź na bieżąco z najlepszymi praktykami w pielęgnacji auta. Sprawdź nasze wpisy.</p>
+            </div>
+            <div class="blog__grid">
+                <article class="blog-card fade-up">
+                    <div class="img-placeholder img-placeholder--blog">
+                        <img src="assets/images/blog-1.jpg" alt="Korekta lakieru">
+                    </div>
+                    <div class="blog-card__body">
+                        <div class="blog-card__meta">
+                            <span class="blog-card__cat">Korekta lakieru</span>
+                            <span class="blog-card__date">5 czerwca 2026</span>
+                        </div>
+                        <h4>Jak dbać o auto po korekcie lakieru?</h4>
+                        <a href="#kontakt" class="blog-card__link">
+                            Czytaj więcej
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                    </div>
+                </article>
+                <article class="blog-card fade-up">
+                    <div class="img-placeholder img-placeholder--blog">
+                        <img src="assets/images/blog-2.jpg" alt="Powłoki ochronne">
+                    </div>
+                    <div class="blog-card__body">
+                        <div class="blog-card__meta">
+                            <span class="blog-card__cat">Powłoki ochronne</span>
+                            <span class="blog-card__date">18 maja 2026</span>
+                        </div>
+                        <h4>Powłoka ceramiczna czy wosk – co wybrać?</h4>
+                        <a href="#kontakt" class="blog-card__link">
+                            Czytaj więcej
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                    </div>
+                </article>
+                <article class="blog-card fade-up">
+                    <div class="img-placeholder img-placeholder--blog">
+                        <img src="assets/images/blog-3.jpg" alt="Pielęgnacja">
+                    </div>
+                    <div class="blog-card__body">
+                        <div class="blog-card__meta">
+                            <span class="blog-card__cat">Pielęgnacja</span>
+                            <span class="blog-card__date">2 maja 2026</span>
+                        </div>
+                        <h4>Najczęstsze błędy podczas mycia auta</h4>
+                        <a href="#kontakt" class="blog-card__link">
+                            Czytaj więcej
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="kontakt">
+        <div class="contact__inner">
+            <div class="contact__left">
+                <a href="#" class="logo">
+                    <svg class="logo__icon" viewBox="0 0 40 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M2 18C2 17.4477 2.44772 17 3 17H37C37.5523 17 38 17.4477 38 18V22C38 22.5523 37.5523 23 37 23H3C2.44772 23 2 22.5523 2 22V18Z" fill="#F97316"/>
+                        <path d="M8 17V12C8 9.79086 9.79086 8 12 8H28C30.2091 8 32 9.79086 32 12V17" stroke="#F97316" stroke-width="2"/>
+                        <circle cx="10" cy="23" r="3" fill="#F97316"/>
+                        <circle cx="30" cy="23" r="3" fill="#F97316"/>
+                    </svg>
+                    AutoVera
+                </a>
+                <h2>Gotowy, aby Twoje auto wyglądało lepiej niż kiedykolwiek?</h2>
+                <p>Skontaktuj się z nami – odpiszemy w ciągu kilku godzin i umówimy termin oględzin Twojego auta.</p>
+                <div class="contact__btns">
+                    <a href="#kontakt" class="btn btn--orange">Umów wizytę</a>
+                    <a href="tel:+48600000000" class="btn btn--ghost">Zadzwoń teraz</a>
+                </div>
+                <div class="contact__info">
+                    <div class="contact__info-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/>
+                            <circle cx="12" cy="10" r="3"/>
+                        </svg>
+                        ul. Detailingowa 12, 00-001 Warszawa
+                    </div>
+                    <div class="contact__info-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                            <polyline points="22,6 12,13 2,6"/>
+                        </svg>
+                        zapytanie@pssyho.int.pl
+                    </div>
+                    <div class="contact__info-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/>
+                        </svg>
+                        +48 600 000 000
+                    </div>
+                </div>
+            </div>
+            <form class="contact-form" id="contactForm">
+                <h3>Wyślij zapytanie</h3>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Imię i nazwisko</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Numer telefonu</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="car">Marka i model auta</label>
+                    <input type="text" id="car" name="car">
+                </div>
+                <div class="form-group">
+                    <label for="service">Wybierz usługę</label>
+                    <select id="service" name="service" required>
+                        <option value="">-- Wybierz usługę --</option>
+                        <option value="mycie">Mycie detailingowe</option>
+                        <option value="korekta">Korekta lakieru</option>
+                        <option value="ceramic">Powłoki ceramiczne</option>
+                        <option value="wnetrze">Czyszczenie wnętrza</option>
+                        <option value="tapicerka">Pranie tapicerki</option>
+                        <option value="reflektory">Polerowanie reflektorów</option>
+                        <option value="felgi">Zabezpieczenie felg</option>
+                        <option value="sprzedaz">Przygotowanie auta do sprzedaży</option>
+                        <option value="inna">Inna / Zapytanie ogólne</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="message">Wiadomość</label>
+                    <textarea id="message" name="message" rows="4"></textarea>
+                </div>
+                <div class="form-group form-honeypot">
+                    <label for="website">Nie wypełniaj tego pola</label>
+                    <input type="text" id="website" name="_honey">
+                </div>
+                <button type="submit" class="btn btn--orange btn--block">Wyślij zgłoszenie</button>
+                <div class="form-success" id="formSuccess">✓ Dziękujemy! Zgłoszenie zostało wysłane.</div>
+                <div class="form-error" id="formError">Uzupełnij wymagane pola: imię, telefon i wybierz usługę.</div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer__top">
+            <div class="footer__col footer__col--brand">
+                <a href="#" class="logo">
+                    <svg class="logo__icon" viewBox="0 0 40 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M2 18C2 17.4477 2.44772 17 3 17H37C37.5523 17 38 17.4477 38 18V22C38 22.5523 37.5523 23 37 23H3C2.44772 23 2 22.5523 2 22V18Z" fill="#F97316"/>
+                        <path d="M8 17V12C8 9.79086 9.79086 8 12 8H28C30.2091 8 32 9.79086 32 12V17" stroke="#F97316" stroke-width="2"/>
+                        <circle cx="10" cy="23" r="3" fill="#F97316"/>
+                        <circle cx="30" cy="23" r="3" fill="#F97316"/>
+                    </svg>
+                    AutoVera
+                </a>
+                <p>Profesjonalne centrum auto detailingu w Warszawie. Dbamy o każdy detal – bo Twoje auto zasługuje na najlepsze.</p>
+                <div class="footer__socials">
+                    <a href="https://facebook.com/autovera" class="social" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                        </svg>
+                    </a>
+                    <a href="https://instagram.com/autovera" class="social" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                        </svg>
+                    </a>
+                    <a href="https://youtube.com/@autovera" class="social" aria-label="YouTube" target="_blank" rel="noopener noreferrer">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                        </svg>
+                    </a>
+                    <a href="https://tiktok.com/@autovera" class="social" aria-label="TikTok" target="_blank" rel="noopener noreferrer">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer__col">
+                <h4>Nawigacja</h4>
+                <ul>
+                    <li><a href="#hero">Start</a></li>
+                    <li><a href="#uslugi">Usługi</a></li>
+                    <li><a href="#dlaczego">Dlaczego my</a></li>
+                    <li><a href="#realizacje">Jak działamy</a></li>
+                    <li><a href="#blog">Blog</a></li>
+                    <li><a href="#kontakt">Kontakt</a></li>
+                </ul>
+            </div>
+            <div class="footer__col">
+                <h4>Usługi</h4>
+                <ul>
+                    <li><a href="#">Mycie detailingowe</a></li>
+                    <li><a href="#">Korekta lakieru</a></li>
+                    <li><a href="#">Powłoki ceramiczne</a></li>
+                    <li><a href="#">Czyszczenie wnętrza</a></li>
+                    <li><a href="#">Pranie tapicerki</a></li>
+                    <li><a href="#">Przygotowanie do sprzedaży</a></li>
+                </ul>
+            </div>
+            <div class="footer__col">
+                <h4>Kontakt</h4>
+                <ul>
+                    <li><a href="tel:+48600000000">+48 600 000 000</a></li>
+                    <li><a href="mailto:zapytanie@pssyho.int.pl">zapytanie@pssyho.int.pl</a></li>
+                    <li>ul. Detailingowa 12<br>00-001 Warszawa</li>
+                    <li>Pon–Sob: 8:00–18:00</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <div>© 2026 AutoVera. Wszelkie prawa zastrzeżone.</div>
+            <div class="footer__bottom-links">
+                <a href="#">Polityka prywatności</a>
+                <a href="#">Regulamin</a>
+            </div>
+            <div class="footer__credit">Created by <strong>pssyho</strong></div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
